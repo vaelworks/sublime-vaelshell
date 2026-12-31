@@ -3,6 +3,7 @@
 name: VaelShell
 file_extensions:
   - vsh
+  - vash
   - vshm
 scope: source.vsh
 contexts:
